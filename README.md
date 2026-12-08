@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Arnold Nyakego 👋
 
-<!--
-**Nyakego10/Nyakego10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an aspiring Frontend Developer and Software Development student at Moringa School, based in Nairobi, Kenya.
 
-Here are some ideas to get you started:
+### 🚀 About Me
+- 🌱 Currently learning JavaScript and React and Python.
+- 💻 Building practical projects to strengthen my development skills.
+- 🎯 Working towards becoming a professional Frontend Developer.
+- 🤝 Interested in collaborating on beginner-friendly software development projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Technologies I'm Learning
+- HTML
+- CSS
+- JavaScript
+- React
+- Python
+- Git and GitHub
+
+### 📌 Featured Project
+**Campus Connect** – A student community platform for discovering campus events, clubs, and activities. *(Currently in development.)*
+
+### 📫 Connect With Me
+- GitHub: [@Nyakego10](https://github.com/Nyakego10)
+
+
+
